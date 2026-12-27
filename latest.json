@@ -1,0 +1,5 @@
+{
+  "version": "0.9.34",
+  "url": "https://raw.githubusercontent.com/andrantis/hatchlings-ota/main/hatchlings_esp32.ino.bin",
+  "notes": "3x4 numeric PIN pad (1517), spoiler-free non-duplicate Mystery Eggs, 5k/10k resetting slot unlocks, charging fix, clock TZ fix, and auto-OTA while charging."
+}
