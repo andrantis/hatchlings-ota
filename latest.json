@@ -1,5 +1,5 @@
 {
-  "version": "0.9.36",
+  "version": "0.9.37",
   "url": "https://raw.githubusercontent.com/andrantis/hatchlings-ota/main/hatchlings_esp32.ino.bin",
-  "notes": "Fix hunger bar notch mismatch (refuse meal only at 100% full, accurate bar rounding)"
+  "notes": "Endless 3-heart Puddle Jump with progressive speed, physical jump bonus, and per-pet high scores"
 }
