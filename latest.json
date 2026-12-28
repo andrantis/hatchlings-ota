@@ -1,5 +1,5 @@
 {
-  "version": "0.9.38",
+  "version": "0.9.39",
   "url": "https://raw.githubusercontent.com/andrantis/hatchlings-ota/main/hatchlings_esp32.ino.bin",
-  "notes": "Endless 3-heart Catch the Bones with progressive speed, reachable spawns, and per-pet high scores"
+  "notes": "Add Hide & Seek step-counter mini-game with Hot/Cold radar, Hidden Treat + Bond Super-Boost, and per-pet found & steps tracking"
 }
