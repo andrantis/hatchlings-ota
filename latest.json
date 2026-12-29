@@ -1,5 +1,5 @@
 {
-  "version": "0.9.39",
+  "version": "0.9.40",
   "url": "https://raw.githubusercontent.com/andrantis/hatchlings-ota/main/hatchlings_esp32.ino.bin",
-  "notes": "Add Hide & Seek step-counter mini-game with Hot/Cold radar, Hidden Treat + Bond Super-Boost, and per-pet found & steps tracking"
+  "notes": "Require PIN 1517 to open Reset menu plus confirmation modal before New Egg or Full Wipe"
 }
