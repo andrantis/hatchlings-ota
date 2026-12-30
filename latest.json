@@ -1,5 +1,5 @@
 {
-  "version": "0.9.43",
+  "version": "0.9.44",
   "url": "https://raw.githubusercontent.com/andrantis/hatchlings-ota/main/hatchlings_esp32.ino.bin",
-  "notes": "Add 36-badge Achievements Trophy Case, Trainer Ranks, and 5 unlockable backyard themes (Backyard, Beach, Sakura, Snow, Space)"
+  "notes": "Update Walkie Day threshold to 1,000 steps (200 steps per paw) and clarify Walkie Day achievement descriptions"
 }
