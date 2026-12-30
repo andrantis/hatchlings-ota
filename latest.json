@@ -1,5 +1,5 @@
 {
-  "version": "0.9.41",
+  "version": "0.9.42",
   "url": "https://raw.githubusercontent.com/andrantis/hatchlings-ota/main/hatchlings_esp32.ino.bin",
-  "notes": "Fix sleeping energy recharge across NTP/boot syncs, self-heal simCarryMs/timeScale, and show live ENR% when sleeping"
+  "notes": "Add 8 new animals (18 total: White Sheep, Black Sheep, Baby Pig, Ragdoll Cat, Border Collie, Baby Chicken, Baby Penguin, Baby Goat) and expand Breed Picker to 24 slots"
 }
