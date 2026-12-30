@@ -1,5 +1,5 @@
 {
-  "version": "0.9.44",
+  "version": "0.9.45",
   "url": "https://raw.githubusercontent.com/andrantis/hatchlings-ota/main/hatchlings_esp32.ino.bin",
-  "notes": "Update Walkie Day threshold to 1,000 steps (200 steps per paw) and clarify Walkie Day achievement descriptions"
+  "notes": "Clear 0-100% Bond progress labels (NEEDS LOVE -> FRIENDLY PAL -> CLOSE BUDDY -> BEST FRIEND 100%!) and stronger Daycare Rusty Bond penalty softened by daily Wave Hi visits"
 }
